@@ -35,9 +35,10 @@
 
 ## 📊 Developer Insights & Metrics
 
+
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdulongit&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulongit&layout=compact&theme=dark&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abdulongit&show_icons=true&theme=dark" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulongit&layout=compact&theme=dark" height="150" alt="Top Languages" />
 </p>
 
 ---
